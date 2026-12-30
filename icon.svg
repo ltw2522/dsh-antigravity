@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="反重力桥接">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="3 4"/>
+  <path d="M15 47c8-2 12-8 15-17 2-6 6-10 13-12" fill="none" stroke="url(#beam)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M39 17l8-1-2 8" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="15" cy="47" r="4.5" fill="#22d3ee"/>
+  <circle cx="47" cy="17" r="3.2" fill="#f0abfc"/>
+</svg>

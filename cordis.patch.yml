@@ -1,0 +1,15 @@
+# DSH 的 Loader 补丁：只插入一条 Host 插件，不改动 profile 原文件。
+- insert:
+    - id: antigravity-bridge
+      name: "@ltw2522/dsh-antigravity"
+      config:
+        # 留空即自动使用 %LOCALAPPDATA%\Programs\antigravity\resources\bin\language_server.exe
+        executable: ""
+        # 留空即自动使用 ~\.gemini\antigravity
+        home: ""
+        # 新建会话的默认档位：flash_lite（省额度）/ flash / pro
+        defaultModel: "flash"
+        # 单次调用默认最多等多久（秒）；工具参数 waitSeconds 可覆盖
+        defaultWaitSeconds: 120
+        # 单次 agentapi 控制命令自身的超时（毫秒）
+        cliTimeoutMs: 30000
